@@ -3,7 +3,7 @@ module github.com/rsteube/lobsang
 go 1.24.2
 
 require (
-	github.com/charmbracelet/bubbles v1.0.0
+	github.com/charmbracelet/bubbles v1.0.1
 	github.com/charmbracelet/bubbletea v1.3.10
 	github.com/rsteube/carapace v0.50.2
 	github.com/rsteube/carapace-bin v0.30.2
